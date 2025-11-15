@@ -16,7 +16,7 @@ html,body{
 .cont{
     width: 100%;
     height: 100%;
-    background-image: url("../images/h1_hero.png");
+    background-image: url("image/h1_hero.png");
     background-size: cover;
     
 }
@@ -167,7 +167,7 @@ html,body{
     height: 500px;
     /* border: 1px solid blueviolet; */
     margin-top: 180px;
-    background-image: url("../images/about2.png");
+    background-image: url("image/about2.png");
     background-size: cover;
 }
 
@@ -227,7 +227,7 @@ html,body{
     height: 600px;
      /* border:1px solid black; */
      padding: 30px;
-    background-image: url("../images/sabout3.png");
+    background-image: url("image/sabout3.png");
     background-size: cover;
 }
 .about3-sec{
